@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Dummy motor apparel photo for Garage Signature Tee">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#17120d"/>
+      <stop offset="100%" stop-color="#5f461c"/>
+    </linearGradient>
+    <linearGradient id="shirt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2c231a"/>
+      <stop offset="100%" stop-color="#0d0b09"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <rect x="60" y="60" width="680" height="880" rx="36" fill="rgba(255,255,255,0.03)" stroke="rgba(216,195,154,0.2)"/>
+  <ellipse cx="400" cy="830" rx="190" ry="32" fill="rgba(0,0,0,0.35)"/>
+  <path d="M270 270 330 210c20-18 42-28 70-28s50 10 70 28l60 60 86 48-48 126-60-34v336H252V410l-60 34-48-126 86-48Z" fill="url(#shirt)" stroke="rgba(216,195,154,0.26)" stroke-width="8"/>
+  <rect x="344" y="232" width="112" height="44" rx="22" fill="#111"/>
+  <rect x="300" y="394" width="200" height="70" rx="16" fill="rgba(216,195,154,0.08)" stroke="rgba(216,195,154,0.26)"/>
+  <text x="400" y="440" fill="#d8c39a" font-size="30" font-family="Arial, sans-serif" text-anchor="middle" letter-spacing="4">I'AM WORKS</text>
+  <text x="82" y="118" fill="rgba(255,255,255,0.72)" font-size="28" font-family="Arial, sans-serif" letter-spacing="6">DUMMY LOOKBOOK</text>
+  <text x="82" y="900" fill="#f5efe4" font-size="44" font-family="Arial, sans-serif" font-weight="700">Garage Signature Tee</text>
+</svg>

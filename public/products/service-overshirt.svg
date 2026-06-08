@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Dummy motor apparel photo for Service Overshirt">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#100e0a"/>
+      <stop offset="100%" stop-color="#7a6441"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <rect x="56" y="56" width="688" height="888" rx="38" fill="rgba(255,255,255,0.025)" stroke="rgba(216,195,154,0.16)"/>
+  <ellipse cx="400" cy="842" rx="198" ry="34" fill="rgba(0,0,0,0.34)"/>
+  <path d="M270 276 336 212c18-18 38-28 64-28s46 10 64 28l66 64 76 44-42 118-58-34v354H294V404l-58 34-42-118 76-44Z" fill="#3b3126" stroke="rgba(216,195,154,0.22)" stroke-width="8"/>
+  <path d="M400 208v550" stroke="rgba(216,195,154,0.24)" stroke-width="8"/>
+  <rect x="292" y="420" width="72" height="90" rx="14" fill="rgba(0,0,0,0.18)" stroke="rgba(216,195,154,0.24)"/>
+  <rect x="436" y="420" width="72" height="90" rx="14" fill="rgba(0,0,0,0.18)" stroke="rgba(216,195,154,0.24)"/>
+  <text x="82" y="118" fill="rgba(255,255,255,0.7)" font-size="28" font-family="Arial, sans-serif" letter-spacing="6">DUMMY LOOKBOOK</text>
+  <text x="82" y="900" fill="#f5efe4" font-size="44" font-family="Arial, sans-serif" font-weight="700">Service Overshirt</text>
+</svg>
