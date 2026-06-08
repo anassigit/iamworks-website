@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Dummy motor apparel photo for Weekend Rally Jersey">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#130f0b"/>
+      <stop offset="100%" stop-color="#875d2d"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <rect x="58" y="58" width="684" height="884" rx="36" fill="rgba(255,255,255,0.02)" stroke="rgba(216,195,154,0.16)"/>
+  <ellipse cx="400" cy="840" rx="196" ry="34" fill="rgba(0,0,0,0.34)"/>
+  <path d="M252 300 336 214c18-18 35-28 64-28s46 10 64 28l84 86 96 52-52 132-68-40v332H276V444l-68 40-52-132 96-52Z" fill="#1f1c18" stroke="rgba(216,195,154,0.24)" stroke-width="8"/>
+  <path d="M248 430 552 430" stroke="#d8c39a" stroke-width="18"/>
+  <path d="M286 512 514 512" stroke="#d8c39a" stroke-width="12" opacity=".8"/>
+  <path d="M324 594 476 594" stroke="#f5efe4" stroke-width="10" opacity=".7"/>
+  <text x="400" y="420" fill="#111" font-size="54" font-family="Arial, sans-serif" font-weight="700" text-anchor="middle">RALLY</text>
+  <text x="82" y="118" fill="rgba(255,255,255,0.7)" font-size="28" font-family="Arial, sans-serif" letter-spacing="6">DUMMY LOOKBOOK</text>
+  <text x="82" y="900" fill="#f5efe4" font-size="44" font-family="Arial, sans-serif" font-weight="700">Weekend Rally Jersey</text>
+</svg>
